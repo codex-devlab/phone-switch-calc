@@ -5,7 +5,7 @@
 
 - 외부 CDN·라이브러리 없음. `index.html` 파일 하나로 동작합니다.
 - 입력값은 브라우저 `localStorage`에만 저장되고 서버로 전송되지 않습니다.
-- 로그인·결제·광고·추적 스크립트가 없습니다.
+- 로그인·결제 기능이 없습니다. 공개 페이지(https://codex-devlab.github.io/phone-switch-calc/)에는 Google AdSense(광고)와 Google Analytics(방문 통계) 스크립트가 포함되어 있으며, 계산에 쓰는 입력값은 여전히 `localStorage`에만 남습니다.
 
 ## 비교하는 경로
 
